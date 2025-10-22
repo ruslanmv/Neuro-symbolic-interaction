@@ -161,7 +161,8 @@ This repository provides a neuro-symbolic interaction model using IBM Watson and
 ### IBM Applications with Neuro Simbolic Approach
 An incorporation of this sytems is applied as new feture to the the Decision Making 
 
-https://github.com/ruslanmv/rule-based-llms
+
+[rule-based-llms](https://github.com/ruslanmv/ai-chatbot-rules-ontology-odm)
 
 
 
